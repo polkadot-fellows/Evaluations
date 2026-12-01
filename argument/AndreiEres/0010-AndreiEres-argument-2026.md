@@ -1,9 +1,10 @@
 # Argument-0010: Retention at Rank II
 
-|                  |             |
-| ---------------- | ----------- |
-| **Report Date**  | 2026/11/30  |
-| **Submitted by** | Andrei Eres |
+|                  |                             |
+| ---------------- | --------------------------- |
+| **Report Date**  | 2026/11/30                  |
+| **Submitted by** | Andrei Eres                 |
+| **Sponsored by** | N/A (not claiming a salary) |
 
 ## Member details
 
@@ -12,7 +13,11 @@
 - Current rank: 2
 - Date of initial induction: 2024/07/19
 - Date of last report: 2026/08/28
-- Area(s) of Expertise/Interest: Statement Store, Parachain Consensus, Nodes Scalability and Observability, Subsystem Benchmarking
+- Link to last report: [Argument-0009: Retention at Rank II](https://github.com/polkadot-fellows/Evaluations/blob/main/argument/AndreiEres/0009-AndreiEres-argument-2026.md)
+- [Subsystems](../../subsystems.md) developed/maintained:
+    - Individuality (Proof-of-Personhood, Statement store)
+    - Nodes (SDK, Omni-Node, RPCs, Light-clients, tooling)
+    - Parachains (Consensus, PVF execution, disputes, collator protocol)
 
 
 ## Reporting period
