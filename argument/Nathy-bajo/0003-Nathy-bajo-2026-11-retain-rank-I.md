@@ -18,6 +18,7 @@
 - [Subsystems](../../subsystems.md) developed/maintained:
     - Revive (Smart Contracts, EVM precompiles, compatibility): most of my time
     - Runtimes (Engineering, Security, Benchmarking): fellowship runtimes upkeep
+    - Nodes (SDK, Omni-Node, RPCs, Light-clients, tooling): ETH RPC in the omni node, JSON-RPC spec
 
 
 ## Reporting period
@@ -55,6 +56,12 @@ This was the "in progress" item last time and it has moved a fair bit. [#12760](
 
 Most of this period's work there was review rounds with Alex and Omar. The feature is now properly additive (`experimental-eth-rpc-in-node` compiles it in, `--eth-rpc` turns it on), the feature blocks that were upsetting zepter are gone, metadata is checked in and tested by hashing only `Revive`, `System` and `ReviveApi`, and the tests run in CI with the feature enabled. Alex approved it, and it's waiting on final review to merge.
 
+### Finding a transaction over the JSON-RPC spec
+
+There is still no standard RPC that tells you which block a transaction landed in, so wallets and explorers end up downloading block bodies to find out. I raised this in [json-rpc-interface-spec#181](https://github.com/paritytech/json-rpc-interface-spec/issues/181) and have been working the spec change in [#182](https://github.com/paritytech/json-rpc-interface-spec/pull/182).
+
+The PR had been sitting since May. In November @josepot reviewed it and suggested a much smaller shape, and I reworked it the next day. It is now `archive_unstable_findTransaction`: it takes a `transactionHash` and a required `from` block hash, returns the first block on the best chain that includes the transaction, and returns a well known error (`-32820`) when `from` is unknown or off the best chain. Nodes can index only recent blocks and say so, without having to keep a full index. I also added a short trust section: inclusion can be checked against the header's `extrinsics_root`, while a `null` answer can't be verified trustlessly. Whether nodes should carry the extra index at all is still under discussion with @bkchr and josepot.
+
 ### Fellowship runtimes and other bits
 
 - [runtimes#1348](https://github.com/polkadot-fellows/runtimes/pull/1348): replaces every pallet wide wildcard in the proxy filters of all 12 runtimes with explicit call lists, so a call added in a future pallet upgrade stays denied until someone adds it on purpose. Nothing that can be dispatched today changes. Asked for by @bkchr in [runtimes#1347](https://github.com/polkadot-fellows/runtimes/issues/1347).
@@ -79,8 +86,6 @@ Still open, with a PR of mine against each:
 - [#11221](https://github.com/paritytech/polkadot-sdk/issues/11221): serving the ETH RPC from inside the node without `subxt`.
 - [runtimes#1198](https://github.com/polkadot-fellows/runtimes/issues/1198): removing the Asset Hub migrated pallets from the relays, which today are only call filtered ([runtimes#1208](https://github.com/polkadot-fellows/runtimes/pull/1208), [#1209](https://github.com/polkadot-fellows/runtimes/pull/1209), [#1210](https://github.com/polkadot-fellows/runtimes/pull/1210)).
 - [#12330](https://github.com/paritytech/polkadot-sdk/issues/12330) and [#12329](https://github.com/paritytech/polkadot-sdk/issues/12329): deprecated well-known keys and XCM config boilerplate ([#12445](https://github.com/paritytech/polkadot-sdk/pull/12445), [#12352](https://github.com/paritytech/polkadot-sdk/pull/12352)).
-- [json-rpc-interface-spec#181](https://github.com/paritytech/json-rpc-interface-spec/issues/181): a transaction receipt endpoint for the archive API ([#182](https://github.com/paritytech/json-rpc-interface-spec/pull/182)).
-
 All my open issues: [`polkadot-sdk`](https://github.com/paritytech/polkadot-sdk/issues?q=is%3Aissue+state%3Aopen+author%3ANathy-bajo), [`runtimes`](https://github.com/polkadot-fellows/runtimes/issues?q=is%3Aissue+state%3Aopen+author%3ANathy-bajo).
 
 ### Next period
