@@ -3,7 +3,7 @@
 |                 |              |
 | --------------- |--------------|
 | **Report Date** | 2026/12/07   |
-| **Sponsored by** | N/A (not claiming a salary) |
+| **Sponsored by** | Andrei (Parachains) |
 | **Submitted by**| Serban Iorga |
 
 
