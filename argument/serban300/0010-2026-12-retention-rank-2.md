@@ -3,7 +3,9 @@
 |                 |              |
 | --------------- |--------------|
 | **Report Date** | 2026/12/07   |
+| **Sponsored by** | N/A (not claiming a salary) |
 | **Submitted by**| Serban Iorga |
+
 
 
 ## Member details
@@ -14,14 +16,9 @@
 - Date of initial induction: `2024/04/22`
 - Date of last report: `2026/08/20`
 - Link to last report: https://github.com/polkadot-fellows/Evaluations/pull/334
-- Area(s) of Expertise/Interest:
-    - `Bridges`
-    - `BEEFY`
-    - `MMR`
-    - `XCMP/HRMP/DMP`
-    - `Omni-Node`
-    - `Cumulus Node`
-    - `Parachain Authoring`
+- [Subsystems](../../subsystems.md) developed/maintained:
+    - Nodes (SDK, Omni-Node, RPCs, Light-clients, tooling)
+    - Trustless bridges
 
 
 ## Reporting period
