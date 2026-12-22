@@ -18,7 +18,6 @@
 | Parachains (Consensus, PVF execution, disputes, collator protocol) | Alin, Andrei | | | 
 | Revive (Smart Contracts, EVM precompiles, compatibility) | Alex | | | 
 | Runtimes (FRAME, APIs, integrations) | Joe | | |
-| Runtimes (Engineering, Security, Benchmarking) | Oliver | | | 
 | Runtimes (Metadata, DevX, tooling) | Shawn | | |
 | Scalability (Agile Coretime, Async backing, Elastic scaling) | Robert, Andrei | | | 
 | Staking | Kian | Paolo | |
