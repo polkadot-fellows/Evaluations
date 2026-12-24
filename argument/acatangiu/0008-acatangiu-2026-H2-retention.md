@@ -2,8 +2,9 @@
 
 |                 |                                                                                             |
 | --------------- | ------------------------------------------------------------------------------------------- |
-| **Report Date** | Date of submission (2026/12/21)                                                             |
-| **Submitted by**| Adrian Catangiu                                                                        |
+| **Report Date** | 2026/12/21                                                                                  |
+| **Submitted by**| Adrian Catangiu                                                                             |
+| **Sponsored by**| N/A                                                                                         |
 
 
 ## Member details
@@ -13,7 +14,13 @@
 - Current rank: III (Fellow)
 - Date of initial induction: 2023/06/12
 - Date of last report: 2026/06/23
-- Area(s) of Expertise/Interest: System Chains, XCM, Metanode, Trustless Bridges, BEEFY
+- Link to last report: [Argument-0007: Retention at Rank III](https://github.com/polkadot-fellows/Evaluations/pull/312)
+- [Subsystems](../../subsystems.md) developed/maintained:
+    - XCM
+    - System chains
+    - Metanode
+    - Trustless bridges
+    - BEEFY
 
 
 ## Reporting period
